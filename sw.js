@@ -1,0 +1,4 @@
+// The dashboard is online-only: always request current HTML and assets.
+self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{await caches.delete('casa-dafragu-v1');await self.clients.claim();})()));
+self.addEventListener('notificationclick',event=>{event.notification.close();event.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(list=>{const url=event.notification.data&&event.notification.data.url||'./';for(const client of list){if('focus' in client){client.navigate&&client.navigate(url);return client.focus();}}return clients.openWindow(url);}));});
