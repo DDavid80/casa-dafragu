@@ -102,3 +102,11 @@
 .account-card.civico-house .civico-win{position:absolute;top:42px;width:16px;height:16px;background:#ffd97a;border-radius:3px;box-shadow:0 0 12px rgba(255,217,122,.75);pointer-events:none;padding:0!important}
 .account-card.civico-house .civico-win.left{left:16px}
 .account-card.civico-house .civico-win.right{right:16px}
+
+/* Casetta Civico 65 v2: tutto dentro il box, niente elementi fuori che si tagliano su smartphone */
+.account-card.civico-house{margin-top:0!important;padding-top:44px!important;overflow:hidden!important}
+.account-card.civico-house::before{left:0!important;right:0!important;top:0!important;height:34px!important}
+.account-card.civico-house::after{bottom:0!important}
+.account-card.civico-house .civico-win{top:52px!important}
+.account-card.civico-house .civico-win.left{left:14px!important}
+.account-card.civico-house .civico-win.right{right:14px!important}
