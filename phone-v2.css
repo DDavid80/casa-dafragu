@@ -95,7 +95,7 @@
 :root[data-theme="byd"]:not([data-graphic-style="ios"]):not([data-graphic-style="eighties"]):not([data-graphic-style="cartoon"]) :is(input,textarea)::placeholder { color:#b3c4c0; opacity:1; }
 
 /* Box conto CIVICO 65 a casetta (variante B, scelta da Davide 15/12/2026) */
-.account-card.civico-house{position:relative;margin-top:28px;padding-top:34px;border-radius:6px 6px 16px 16px;background:linear-gradient(#ffd97a,#ffd97a) 16px 40px/16px 16px no-repeat,linear-gradient(#ffd97a,#ffd97a) calc(100% - 16px) 40px/16px 16px no-repeat,linear-gradient(180deg,#1d2a38,#141e29);overflow:visible}
+.account-card.civico-house{position:relative;margin-top:28px;padding-top:34px;border-radius:6px 6px 16px 16px;background-color:#182635;background-image:linear-gradient(#ffd97a,#ffd97a),linear-gradient(#ffd97a,#ffd97a),linear-gradient(180deg,#1d2a38,#141e29)!important;background-repeat:no-repeat,no-repeat,no-repeat;background-position:16px 42px,calc(100% - 32px) 42px,0 0;background-size:16px 16px,16px 16px,100% 100%;overflow:visible}
 .account-card.civico-house::before{content:"";position:absolute;left:-4px;right:-4px;top:-26px;height:30px;background:linear-gradient(135deg,#c96a4a,#9c4a33);clip-path:polygon(50% 0,100% 100%,0 100%);pointer-events:none}
 .account-card.civico-house::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:36px;height:46px;background:#0f1722;border:2px solid #3a4d63;border-bottom:none;border-radius:18px 18px 0 0;box-shadow:inset -14px 0 0 -8px #e8b34b;pointer-events:none}
 .account-card.civico-house small{padding-bottom:52px}
