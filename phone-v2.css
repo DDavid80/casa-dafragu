@@ -99,3 +99,6 @@
 .account-card.civico-house::before{content:"";position:absolute;left:-4px;right:-4px;top:-26px;height:30px;background:linear-gradient(135deg,#c96a4a,#9c4a33);clip-path:polygon(50% 0,100% 100%,0 100%);pointer-events:none}
 .account-card.civico-house::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:36px;height:46px;background:#0f1722;border:2px solid #3a4d63;border-bottom:none;border-radius:18px 18px 0 0;box-shadow:inset -14px 0 0 -8px #e8b34b;pointer-events:none}
 .account-card.civico-house small{padding-bottom:52px}
+.account-card.civico-house .civico-win{position:absolute;top:42px;width:16px;height:16px;background:#ffd97a;border-radius:3px;box-shadow:0 0 12px rgba(255,217,122,.75);pointer-events:none;padding:0!important}
+.account-card.civico-house .civico-win.left{left:16px}
+.account-card.civico-house .civico-win.right{right:16px}
