@@ -1,4 +1,4 @@
-<!doctype html><html lang="it"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="theme-color" content="#0f171d"/><title>Dafragu Home · parallela</title><script type="module" crossorigin src="./index-8b48c727696508.js"></script><link rel="stylesheet" crossorigin href="./index-2T_OmwI3.css"><link rel="stylesheet" href="./phone-v2.css?v=20261215-casetta2" /><script defer src="./phone-v2.js"></script><meta name="casa-build" content="1797346079"><style>
+<!doctype html><html lang="it"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="theme-color" content="#0f171d"/><title>Dafragu Home · parallela</title><script type="module" crossorigin src="./index-8b48c727696508.js"></script><link rel="stylesheet" crossorigin href="./index-2T_OmwI3.css"><link rel="stylesheet" href="./phone-v2.css?v=20261215-casetta2" /><script defer src="./phone-v2.js"></script><meta name="casa-build" content="1797416245"><style>
 /* Identità della copia e versione installata. */
 .casa-release {
   display: block; width: fit-content; max-width: 100%; margin: .25rem 0;
@@ -38,6 +38,39 @@
 .account-card.acc-mediolanum{background:linear-gradient(180deg,#33240f,#211708)!important;border-color:#d9a441!important}
 .account-card.acc-trade{background:linear-gradient(180deg,#101820,#0a0f14)!important;border-color:#3dffa0!important}
 .account-card.acc-satispay{background:linear-gradient(180deg,#38161c,#241014)!important;border-color:#ff5c7a!important}
+</style><style id="account-contrast">
+/* Matched surface and ink for account cards, house and total */
+:root:root:root .page-grid:has(.patrimony-card.piggy) :is(.account-card, .patrimony-card.piggy):is(.positive,.negative) {
+  --tile-pastel:#b4cde4; --tile-deep:#36536a;
+  --tile-base:var(--tile-pastel); --tile-end:#e4ebf3;
+  --tile-text:#132338; --tile-plus:#004334; --tile-minus:#790e27;
+  background:linear-gradient(130deg,var(--tile-base),var(--tile-end)) !important;
+  border-color:var(--tile-deep) !important;
+}
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-n26 { --tile-pastel:#94ddd0; --tile-deep:#18625f; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-viaggi { --tile-pastel:#a3ceef; --tile-deep:#245483; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-salv { --tile-pastel:#ebd18a; --tile-deep:#645122; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-utenze { --tile-pastel:#d3bbec; --tile-deep:#593e78; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-revolut { --tile-pastel:#bdb9f1; --tile-deep:#443979; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-bper { --tile-pastel:#99dab1; --tile-deep:#215e46; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-mediolanum { --tile-pastel:#efbe8c; --tile-deep:#70441d; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-trade { --tile-pastel:#afc7d7; --tile-deep:#37546a; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.acc-satispay { --tile-pastel:#f3b2bd; --tile-deep:#793348; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.civico-house { --tile-pastel:#b3cbdf; --tile-deep:#34536c; }
+:root:root:root .page-grid:has(.patrimony-card.piggy) .patrimony-card.piggy { --tile-pastel:#e9bace; --tile-deep:#673853; }
+:root:is([data-graphic-style="ios"],[data-graphic-style="eighties"],[data-theme="byd"]:not([data-graphic-style="cartoon"])):root:root .page-grid:has(.patrimony-card.piggy) :is(.account-card, .patrimony-card.piggy) {
+  --tile-base:var(--tile-deep); --tile-end:#23334b; --tile-text:#fff;
+  --tile-plus:#a1ffda; --tile-minus:#ffd2d9;
+  border-color:var(--tile-pastel) !important;
+}
+:root:root:root .page-grid:has(.patrimony-card.piggy) :is(.account-card, .patrimony-card.piggy):is(.positive,.negative) > :is(strong,small,span:not([class])) {
+  color:var(--tile-text) !important; -webkit-text-fill-color:currentColor !important;
+  opacity:1 !important; text-shadow:none !important;
+}
+:root:root:root .page-grid:has(.patrimony-card.piggy) :is(.account-card, .patrimony-card.piggy).positive > strong:not(.balance-masked) {color:var(--tile-plus) !important}
+:root:root:root .page-grid:has(.patrimony-card.piggy) :is(.account-card, .patrimony-card.piggy).negative > strong:not(.balance-masked) {color:var(--tile-minus) !important}
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card.selected {outline:3px solid var(--coral);outline-offset:1px}
+:root:root:root .page-grid:has(.patrimony-card.piggy) .account-card .account-delete {color:#861831 !important;background:#ffedf1 !important;opacity:1 !important}
 </style></head><body><div id="root"></div><script>(()=>{const A="/api/movements",E=n=>new Intl.NumberFormat("it-IT",{style:"currency",currency:"EUR"}).format(n),C=()=>document.querySelector("#dup-review")?.remove();function box(a){let x=document.createElement("div");x.id="dup-review";x.style="position:fixed;inset:0;z-index:9999;background:#06111acc;display:grid;place-items:center;padding:16px;color:#eff5ff";x.innerHTML='<section style="width:min(680px,100%);max-height:88dvh;overflow:auto;background:#101c31;border:1px solid #3f6288;border-radius:22px;padding:22px"><button aria-label="close" style="float:right;border:0;background:none;color:white;font-size:28px">×</button><p style="margin:0;color:#91b8e8;font-weight:800;font-size:12px">CONTROLLO DOPPIONI</p><h2 style="margin:7px 0">Solo i movimenti segnalati</h2><p style="color:#bfcee1">Puoi modificarli o eliminarli direttamente da qui.</p><div></div></section>';let d=x.querySelector("section div");a.forEach(m=>{let r=document.createElement("article");r.style="display:grid;grid-template-columns:1fr auto;gap:10px;border-top:1px solid #34506f;padding:13px 0";r.innerHTML='<div><b></b><small style="display:block;color:#b9c6d6"></small></div><div><strong></strong><br><button data-e="">Modifica</button> <button data-d="">Elimina</button></div>';r.querySelector("b").textContent=m.description;r.querySelector("small").textContent=m.date+" · "+m.person+(m.commonAccount?" · "+m.commonAccount:"");const t=r.querySelector("strong"),isIncome=m.kind==="Entrata";t.style.color=isIncome?"#62eab5":"#ff8ca3";t.textContent=(isIncome?"+":"−")+" "+E(m.amount);r.querySelector("[data-e]").dataset.e=String(m.id);r.querySelector("[data-d]").dataset.d=String(m.id);d.append(r)});x.querySelectorAll("button[data-e],button[data-d]").forEach(b=>b.style="margin-top:8px;padding:7px 9px;border-radius:8px;border:1px solid #63a9dc;background:#173656;color:#fff;font-weight:700");x.onclick=async e=>{if(e.target===x||e.target.getAttribute("aria-label")==="close")return C();let b=e.target.closest("button[data-e],button[data-d]");if(!b)return;let m=a.find(v=>v.id===(+b.dataset.e||+b.dataset.d));if(b.dataset.d){if(confirm("Eliminare “"+m.description+"”?")){let q=await fetch(A+"?id="+m.id,{method:"DELETE"});if(q.ok)b.closest("article").remove();else alert("Eliminazione non riuscita.")}return}let description=prompt("Descrizione",m.description),amount=prompt("Importo",m.amount),date=prompt("Data (AAAA-MM-GG)",m.date);if(description!==null&&amount!==null&&date!==null){let q=await fetch(A,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({...m,description,amount:+amount,date})});if(q.ok)location.reload();else alert((await q.json().catch(()=>({}))).error||"Modifica non riuscita.")}};document.body.append(x)}async function O(){let z=await fetch(A).then(r=>r.json()),g=new Map;(z.movements||[]).forEach(m=>{let k=m.date+"|"+(+m.amount).toFixed(2)+"|"+m.description.trim().toLowerCase();g.set(k,[...(g.get(k)||[]),m])});box([...g.values()].filter(v=>v.length>1).flat())}document.addEventListener("click",e=>{let b=e.composedPath().find(n=>n instanceof HTMLButtonElement&&n.textContent.includes("Apri Movimenti"));if(b){e.preventDefault();e.stopImmediatePropagation();O().catch(()=>alert("Non riesco a caricare i movimenti."))}},true)})();</script><script>
 /* This is the build of the loaded document, not the current browser time. */
 (() => {
